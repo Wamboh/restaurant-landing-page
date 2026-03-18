@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant-landing page</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Savory Bites</h2>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li class="dropdown"><a href="#menu">Menu</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#breakfast">Breakfast</a></li>
+                        <li><a href="#starter">Starter</a></li>
+                        <li><a href="#main">Main Dishes</a></li>
+                        <li><a href="#dessert">Dessert</a></li>
+                        <li><a href="#drinks">Drinks</a></li>
+                    </ul>
+                </li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <a href="#reserve" class="btn">Reserve Table</a>
+            <!-- Hamburger for mobile -->
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+        </nav>
+    </header>
+    <section id="hero" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Savory Bites</h1>
+            <p>Delicious meals made fresh every day</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn">View Menu</a>
+                <a href="#reserve" class="btn">Reserve Table</a>
+            </div>
+        </div>
+    </section>
+    <section id="menu" class="menu-section">
+        <h1 class="menu-title">OUR MENU</h1>
+        <div id="breakfast" class="category">
+            <h2>Breakfast</h2>
+          <div class="menu-grid">
+            <div class="menu-card">
+                <img src="images/breakfast1.jpg" alt="breakfast">
+                <div class="menu-info">
+                   <h3>Eggs, waffles & bacon</h3>
+                   <p>Delicious breakfast combo with crispy bacon and fresh waffles.</p>
+                   <span>$40</span>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="images/breakfast2.jpg">
+                <div class="menu-info">
+                    <h3>Boiled Eggs, coffee & bread</h3>
+                    <p>Healthy breakfast served with fresh mango and hot coffee.</p>
+                    <span>$70</span>
+                </div>
+            </div>
+          </div> 
+        </div>
+        <div id="Starter" class="category">
+            <h2>Starter</h2>
+            <div class="menu-grid">
+            <div class="menu-card">
+                <img src="images/ginger-bread.jpg" alt="breakfast">
+                <div class="menu-info">
+                   <h3>Garlic Bread</h3>
+                   <p>Crispy toasted bread topped with rich garlic butter and herbs.</p>
+                   <span>$20</span>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="images/mozzarella-sticks.jpg" alt="breakfast">
+                <div class="menu-info">
+                   <h3>Mozzarella-sticks</h3>
+                   <p>Fried cheese sticks served with a rich and tangy dipping sauce.</p>
+                   <span>$30</span>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="images/spring-rolls.jpg" alt="breakfast">
+                <div class="menu-info">
+                   <h3>Spring-rolls</h3>
+                   <p>Crispy rolls stuffed with fresh vegetables and savory seasoning.</p>
+                   <span>$40</span>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="images/tomato-soup.jpg" alt="breakfast">
+                <div class="menu-info">
+                   <h3>Tomato-soup</h3>
+                   <p>Warm, creamy tomato soup made with fresh herbs and spices.</p>
+                   <span>$30</span>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="images/samosas.jpg" alt="breakfast">
+                <div class="menu-info">
+                   <h3>Samosas</h3>
+                   <p>Golden fried pastries filled with spiced vegetables or meat.</p>
+                   <span>$40</span>
+                </div>
+            </div>
+         </div>
+        </div>
+        <div id="main" class="category">
+            <h2>Main Dishes</h2>
+            <div class="menu-grid">
+            <div class="menu-card">
+                <span class="badge">Popular</span>
+                <img src="images/grilled-steak.jpg" alt="breakfast">
+                <div class="menu-info">
+                   <h3>Grilled-steak</h3>
+                   <p>Juicy grilled steak seasoned with herbs and served with a side of vegetables.</p>
+                   <span>$100</span>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="images/burger.jpg" alt="breakfast">
+                <div class="menu-info">
+                   <h3>Beef Burger</h3>
+                   <p>Grilled beef patty with fresh lettuce, cheese, and sauce in a toasted bun.</p>
+                   <span>$80</span>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="images/fried chicken.jpg" alt="breakfast">
+                <div class="menu-info">
+                   <h3>Fried Chicken</h3>
+                   <p>Crispy golden fried chicken with a flavorful and tender inside.</p>
+                   <span>$90</span>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="images/fish.jpg" alt="breakfast">
+                <div class="menu-info">
+                   <h3>Fish</h3>
+                   <p>Fresh fish grilled to perfection with lemon, herbs, and a light seasoning.</p>
+                   <span>$80</span>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="images/pizza.jpg" alt="breakfast">
+                <div class="menu-info">
+                   <h3>Pizza</h3>
+                   <p>Stone-baked pizza with melted cheese and your choice of toppings like pepperoni, mushrooms, olives, or veggies.</p>
+                   <span>$120</span>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="images/pasta.jpg" alt="breakfast">
+                <div class="menu-info">
+                   <h3>Pasta Alfredo</h3>
+                   <p>Creamy pasta tossed in rich Alfredo sauce with garlic and parmesan cheese.</p>
+                   <span>$70</span>
+                </div>
+            </div>
+            </div>
+        </div>
+        <div id="dessert" class="category">
+            <h2>Dessert</h2>
+            <div class="menu-grid">
+            <div class="menu-card">
+                <img src="images/chocolate-cake.jpg" alt="breakfast">
+                <div class="menu-info">
+                   <h3>Chocolate Cake</h3>
+                   <p>Rich and moist chocolate cake layered with smooth chocolate frosting.</p>
+                   <span>$40</span>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="images/cheese-cake.jpg" alt="breakfast">
+                <div class="menu-info">
+                   <h3>cheese Cake</h3>
+                   <p>Creamy cheesecake with a buttery biscuit base and a smooth finish.</p>
+                   <span>$40</span>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="images/iceCream-sundae.jpg" alt="breakfast">
+                <div class="menu-info">
+                   <h3>Ice Creame sundae</h3>
+                   <p>Warm apple pie filled with cinnamon-spiced apples and a flaky crust.</p>
+                   <span>$70</span>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="images/fruit-salad.jpg" alt="breakfast">
+                <div class="menu-info">
+                   <h3>Fruit Salad</h3>
+                   <p>Fresh mix of seasonal fruits, light, sweet, and refreshing.</p>
+                   <span>$70</span>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="images/Apple-pie.jpg" alt="breakfast">
+                <div class="menu-info">
+                   <h3>Apple Pie</h3>
+                   <p>Warm apple pie filled with cinnamon-spiced apples and a flaky crust.</p>
+                   <span>$80</span>
+                </div>
+            </div>
+            </div>
+        </div>
+        <div id="drinks" class="categories">
+            <h2>Drinks</h2>
+            <div class="menu-grid">
+            <div class="menu-card">
+                <img src="images/cocktail.jpg" alt="breakfast">
+                <div class="menu-info">
+                   <h3>cocktail</h3>
+                   <p>Refreshing mixed drinks crafted with premium spirits and fresh ingredients.</p>
+                   <span>$70</span>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="images/mocktails.jpg" alt="breakfast">
+                <div class="menu-info">
+                   <h3>mocktails</h3>
+                   <p>Delicious non-alcoholic blends of fruits and flavors, perfect for everyone.</p>
+                   <span>$70</span>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="images/mojito.jpg" alt="breakfast">
+                <div class="menu-info">
+                   <h3>Mojito</h3>
+                   <p>Cool and refreshing blend of mint, lime, and soda for a crisp taste.</p>
+                   <span>$80</span>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="images/magarita.jpg" alt="breakfast">
+                <div class="menu-info">
+                   <h3>Margarita</h3>
+                   <p>Classic tangy margarita with lime, a hint of sweetness, and a salted rim.</p>
+                   <span>$90</span>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="images/juice.jpg" alt="breakfast">
+                <div class="menu-info">
+                   <h3>Fresh Juice</h3>
+                   <p>Naturally squeezed fruit juices, fresh, healthy, and full of flavor.</p>
+                   <span>$40</span>
+                </div>
+            </div>
+         </div>
+        </div>
+    </section>
+    <section id="about" class="about-section">
+     <div class="about-container">
+    <div class="about-image">
+      <img src="images/background2.jpg" alt="Restaurant Interior">
+    </div>
+    <div class="about-content">
+      <h2>About Us</h2>
+      <p>
+        Savory Bites is a modern restaurant serving fresh and delicious meals crafted with passion.  
+        Our chefs use the finest ingredients to create an unforgettable dining experience.
+      </p>
+      <p>
+        Whether you’re here for a quick lunch or a cozy dinner, we guarantee mouth-watering dishes and excellent service.
+      </p>
+      <a href="#reserve" class="btn">Reserve a Table</a>
+    </div>
+  </div>
+  </section>
+  <section id="contact" class="contact-section">
+  <div class="contact-container">
+    
+    <!-- Contact Info -->
+    <div class="contact-info">
+      <h2>Contact Us</h2>
+      <p>Have questions or want to book a table? Reach out to us!</p>
+      <ul>
+        <li><strong>Phone:</strong> +123 456 7890</li>
+        <li><strong>Email:</strong> contact@savorybites.com</li>
+        <li><strong>Address:</strong> 123 Food Street, Flavor City</li>
+      </ul>
+    </div>
+
+    <!-- Reserve Table Form -->
+    <div id="reserve" class="reserve-form">
+      <h2>Reserve a Table</h2>
+      <form id="reservationForm">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+        <input type="tel" name="phone" placeholder="Phone Number" required>
+        <input type="date" name="date" required>
+        <input type="time" name="time" required placeholder="time">
+        <input type="number" name="guests" placeholder="Number of Guests" required>
+        <textarea name="message" rows="4" placeholder="Special Requests"></textarea>
+        <button type="submit" class="btn">Reserve Now</button>
+      </form>
+      <p id="formMessage" style="color:orange; margin-top:15px; display:none;">Your reservation is confirmed!</p>
+    </div>
+
+   </div>
+  </section> 
+  <footer class="footer">
+  <div class="footer-container">
+
+    <!-- About -->
+    <div class="footer-about">
+      <h2>Savory Bites</h2>
+      <p>Fresh, delicious meals crafted with passion. Visit us for an unforgettable dining experience!</p>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-links">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Social Media -->
+    <div class="footer-social">
+      <h3>Follow Us</h3>
+      <div class="social-icons">
+        <a href="#" target="_blank"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Footer Bottom -->
+  <div class="footer-bottom">
+    <p>&copy; 2026 Savory Bites. All rights reserved.</p>
+  </div>
+</footer> 
+    <script src="index.js"></script>
+</body>
+</html>
